@@ -1,0 +1,58 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-3 mt-5">
+            <div class="card">
+                <div class="card-body text-center">
+
+                    <h1 class="text-white">Add Products</h1>
+                     
+                    <p class="alert alert-info mt-5">{{showMessage}}</p>
+                    <hr>
+                    <button 
+                    (click)="onClick()"
+                    mat-raised-button
+                    color="primary"
+                    class="my-3"
+                    >
+                    Add Product</button>
+                    <button 
+                    [disabled]="count == 0"
+                    (click)="onRemove()"
+                    mat-raised-button
+                    color="warn"
+                    class="my-3 m-3"
+                    >
+                    Remove Product</button>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-5">
+       <div class="col-md-6 offset-3">
+         <div class="card">
+            <div class="card-body text-center">
+                <h2 class="text-white mb-5">Enter Message</h2>
+                <input 
+                #showText
+                type="text"
+                placeholder="Enter the msg"
+                class="mr-3"
+                (input)="0"
+                >
+              
+                <button 
+                [disabled]="showText.value.trim() === ''"
+                (click)="onSubmit(showText)"
+                mat-raised-button
+                color="accent">Submit</button>
+
+                <hr>
+                <p class="alert alert-primary">{{showtxt}}</p>
+            </div>
+        </div>
+       </div>
+    </div>
+</div>
+
+
